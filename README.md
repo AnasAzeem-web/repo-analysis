@@ -74,4 +74,14 @@ export default defineConfig([
     },
   },
 ])
+## Task 4: Developer Contribution
+* **Name:**  Md Anas Azeem
+* **Roll No:** 251CV226
+
+### Quick Git Reference Cheatsheet
+* `git branch`: Lists all the branches in your local repository.
+* `git checkout -b <branch_name>`: Creates a brand new branch and switches your active workspace to it.
+* `git add <file>`: Stages your changes, preparing them to be committed.
+* `git commit -m "message"`: Permanently saves your staged changes into your local history with a description.
+* `git push`: Sends your local branch commits up to your remote repository on GitHub.
 ```
